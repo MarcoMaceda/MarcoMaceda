@@ -50,7 +50,7 @@
     <img src="assets/copilot.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/jupyter.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/colab.png" height="40"/>&nbsp;&nbsp;
-    <img src="assets/Postman.svg" height="40"/>&nbsp;&nbsp;
+    <img src="assets/claude.svg" height="40"/>&nbsp;&nbsp;
     <img src="assets/512x512.svg" height="40"/>&nbsp;&nbsp;
     <img src="assets/Ubuntu.svg" height="40"/>&nbsp;&nbsp;
     <img src="assets/linux.png" height="40"/>&nbsp;&nbsp;
