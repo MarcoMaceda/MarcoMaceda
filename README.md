@@ -18,7 +18,6 @@
     <img src="assets/c++.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/html.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/css.png" height="40"/>&nbsp;&nbsp;
-    <img src="assets/java.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/python.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/matlab.png" height="40"/>&nbsp;&nbsp;
     <br><br><br>
@@ -35,9 +34,8 @@
     <img src="assets/excel.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/powerpoint.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/vsCode.png" height="40"/>&nbsp;&nbsp;
-    <img src="assets/copilot.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/colab.png" height="40"/>&nbsp;&nbsp;
-    <img src="assets/claude.svg" height="40"/>&nbsp;&nbsp;
+    <img src="assets/claude.png" height="40"/>&nbsp;&nbsp;
     <br><br><br>
 
 </div>
