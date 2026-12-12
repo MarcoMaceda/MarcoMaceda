@@ -37,7 +37,7 @@ I have a deep passion for **game development**. Living in Japan, the heartland o
   <img height=200 src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarcoMaceda&layout=compact&langs_count=8&hide=jupyter%20notebook&card_width=330&theme=catppuccin_latte#gh-light-mode-only" />
 </a>
 
-
+</a>
 <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500">
 
 
