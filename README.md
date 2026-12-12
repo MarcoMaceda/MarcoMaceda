@@ -5,7 +5,7 @@
 <div align="left">
 
 ## 🌍 About Me
-
+Bioengineering graduate and current M.Sc. student in Data Science & Engineering at UTAD, with experience in multi-paradigm software development (systems, functional, and data-oriented).
 
 ## 🎓 Education
 - **Bachelor's Degree in Bioengineering**  
