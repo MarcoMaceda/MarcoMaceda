@@ -15,45 +15,29 @@
 
 ## 💻 Tech
 <b>Languages:</b>&nbsp;&nbsp;&nbsp;
-    <img src="assets/c.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/c++.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/html.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/css.png" height="40"/>&nbsp;&nbsp;
-    <img src="assets/javascript.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/java.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/python.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/matlab.png" height="40"/>&nbsp;&nbsp;
     <br><br><br>
 <b>Libraries & Frameworks:</b>&nbsp;&nbsp;&nbsp;
-    <img src="assets/react.png" height="40"/>&nbsp;&nbsp;
-    <img src="assets/springboot.png" height="40"/>&nbsp;&nbsp;
-    <img src="assets/flutter.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/numpy.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/keras.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/tensorflow.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/pandas.png" height="40"/>&nbsp;&nbsp;
-    <img src="assets/pytorch.png" height="40"/>&nbsp;&nbsp;
-    <img src="assets/scikit-learn.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/matplotlib.png" height="40"/><br><br><br>
-    <b>Tools & Platforms:</b>&nbsp;&nbsp;&nbsp;
-    <img src="assets/git.png" height="40"/>&nbsp;&nbsp;
+<b>Tools & Platforms:</b>&nbsp;&nbsp;&nbsp;
     <img src="assets/githubicon.png" height="40"/>&nbsp;&nbsp;
-    <img src="assets/CLion.png" height="40"/>&nbsp;&nbsp;
-    <img src="assets/IntelliJIDEA.png" height="40"/>&nbsp;&nbsp;
-    <img src="assets/PyCharm.png" height="40"/>&nbsp;&nbsp;
-    <img src="assets/androidstudio.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/antigravity.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/word.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/excel.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/powerpoint.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/vsCode.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/copilot.png" height="40"/>&nbsp;&nbsp;
-    <img src="assets/jupyter.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/colab.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/claude.svg" height="40"/>&nbsp;&nbsp;
-    <img src="assets/512x512.svg" height="40"/>&nbsp;&nbsp;
-    <img src="assets/Ubuntu.svg" height="40"/>&nbsp;&nbsp;
-    <img src="assets/linux.png" height="40"/>&nbsp;&nbsp;
     <br><br><br>
 
 </div>
