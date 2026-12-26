@@ -28,7 +28,7 @@ Bioengineering graduate and current M.Sc. student in Data Science & Engineering 
     <img src="assets/pandas.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/matplotlib.png" height="40"/><br><br><br>
 <b>Tools & Platforms:</b>&nbsp;&nbsp;&nbsp;
-    <img src="assets/githubicon.png" height="40"/>&nbsp;&nbsp;
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/githubicon-white.png"><img src="assets/githubicon.png" height="40"/></picture>&nbsp;&nbsp;
     <img src="assets/antigravity.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/word.png" height="40"/>&nbsp;&nbsp;
     <img src="assets/excel.png" height="40"/>&nbsp;&nbsp;
@@ -42,18 +42,8 @@ Bioengineering graduate and current M.Sc. student in Data Science & Engineering 
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=MarcoMaceda&theme=whatsapp-dark2&card_width=830)](https://git.io/streak-stats)
 
-<a href="https://github.com/anuraghazra/github-readme-stats#gh-dark-mode-only">
-  <img height=200 src="https://github-readme-stats.vercel.app/api?username=MarcoMaceda&show_icons=true&theme=gotham#gh-dark-mode-only" />
-</a>
-<a href="https://github.com/anuraghazra/github-readme-stats#gh-dark-mode-only">
-  <img height=200 src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarcoMaceda&layout=compact&langs_count=8&hide=jupyter%20notebook&card_width=330&theme=gotham#gh-dark-mode-only" />
-</a>
-<a href="https://github.com/anuraghazra/github-readme-stats#gh-light-mode-only">
-  <img height=200 src="https://github-readme-stats.vercel.app/api?username=MarcoMaceda&show_icons=true&theme=catppuccin_latte#gh-light-mode-only" />
-</a>
-<a href="https://github.com/anuraghazra/github-readme-stats#gh-light-mode-only">
-  <img height=200 src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarcoMaceda&layout=compact&langs_count=8&hide=jupyter%20notebook&card_width=330&theme=catppuccin_latte#gh-light-mode-only" />
-</a>
-<img src="C:\Users\Marco\Downloads\Gemini_Generated_Gif_e6cbee52ff1697e2.gif" width="500">
+<p align="center">
+  <img src="assets/Gemini_Generated_Gif_e6cbee52ff1697e2.gif" width="500">
+</p>
 
 
